@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCS • Brasil Cidade Santa RPG</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0f;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #ff2fbf;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff2fbf;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://i.ibb.co/z5Ym9Mp/cidade-bg.jpg') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      font-size: 1.1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      color: white;
+      background: #ff2fbf;
+      box-shadow: 0 0 15px #ff2fbf;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff5ed1;
+      box-shadow: 0 0 25px #ff5ed1;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+      color: #ff2fbf;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: #14141a;
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+      border: 1px solid #222;
+      text-align: center;
+    }
+
+    .card i {
+      font-size: 2rem;
+      color: #ff2fbf;
+      margin-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 20px rgba(255, 47, 191, 0.7);
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+      color: #ff2fbf;
+    }
+
+    .status-bar {
+      background: #111;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .status-item {
+      background: #14141a;
+      padding: 15px 25px;
+      border-radius: 10px;
+      text-align: center;
+      border: 1px solid #222;
+      min-width: 150px;
+    }
+
+    .status-item h5 {
+      font-size: 1.2rem;
+      color: #ff2fbf;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>BCS • Brasil Cidade Santa RPG</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Fórum</a>
+      <a href="#">Regras</a>
+      <a href="#">Loja</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Brasil Cidade Santa RPG</h2>
+    <p>Uma nova era do roleplay — viva, siga, conheça a comunidade e crie sua própria história em um mundo sem limites.</p>
+    <a href="#" class="btn">Entrar no Discord</a>
+    <a href="#" class="btn">Assistir Trailer</a>
+  </section>
+
+  <section>
+    <h3>Como Começar a Jogar?</h3>
+    <div class="cards">
+      <div class="card">
+        <i class="fa-solid fa-download"></i>
+        <h4>1. Baixe o GTA San Andreas</h4>
+        <p>Instale o GTA San Andreas da melhor fonte para você.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-file"></i>
+        <h4>2. Instale o Launcher</h4>
+        <p>Baixe o nosso launcher oficial e siga as instruções de poucos cliques.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-gamepad"></i>
+        <h4>3. Conecte e Divirta-se!</h4>
+        <p>Entre no servidor e viva novas aventuras com uma comunidade ativa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Por que Brasil Cidade Santa?</h3>
+    <div class="cards">
+      <div class="card">
+        <i class="fa-solid fa-coins"></i>
+        <h4>Economia Dinâmica</h4>
+        <p>Sistemas econômicos vivos e eventos que movimentam o mercado.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-star"></i>
+        <h4>Sistemas Únicos</h4>
+        <p>Experiências exclusivas de RP com atenção aos mínimos detalhes.</p>
+      </div>
+      <div class="card">
+        <i class="fa-solid fa-users"></i>
+        <h4>Comunidade Ativa</h4>
+        <p>Eventos diários e suporte constante dentro e fora do jogo.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="status-bar">
+    <div class="status-item">
+      <h5>Jogadores Online</h5>
+      <p>311</p>
+    </div>
+    <div class="status-item">
+      <h5>IP do Servidor</h5>
+      <p>bcs.rpg.samp:7777</p>
+    </div>
+    <div class="status-item">
+      <h5>Ativo há</h5>
+      <p>14d 2h</p>
+    </div>
+  </div>
+
+</body>
+</html>
